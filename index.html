@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A clean daily task planner with priorities and due dates.">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#main" aria-label="My Daily Tasks home"><span class="brand-mark">✓</span><span>daylight<span class="brand-dot">.</span></span></a>
+    <p class="header-note">Make today count.</p>
+  </header>
+  <main id="main" class="page-shell">
+    <section class="welcome" aria-labelledby="page-title">
+      <div><p class="eyebrow">YOUR PERSONAL PLANNER</p><h1 id="page-title">My Daily Tasks</h1><p class="subtitle">A little progress each day adds up.</p></div>
+      <div class="date-card"><span class="date-icon" aria-hidden="true">▦</span><span><strong>Wednesday, December 24</strong><small>Plan your day with intention</small></span></div>
+    </section>
+    <section class="task-panel" aria-labelledby="add-heading">
+      <h2 id="add-heading">Add a new task</h2>
+      <form class="task-form" action="#" method="get">
+        <label class="field field-title"><span>Task title</span><input type="text" name="title" placeholder="What needs to get done?" aria-label="Task title"></label>
+        <label class="field"><span>Due date</span><input type="date" name="due-date" aria-label="Due date"></label>
+        <label class="field"><span>Priority</span><select name="priority" aria-label="Priority"><option>Choose priority</option><option>Low</option><option>Medium</option><option>High</option></select></label>
+        <button class="add-button" type="submit"><span aria-hidden="true">＋</span> Add Task</button>
+      </form>
+    </section>
+    <section class="list-section" aria-labelledby="tasks-heading">
+      <div class="list-heading"><div><h2 id="tasks-heading">Today's focus</h2><p>Five things on your list</p></div><nav class="filters" aria-label="Filter tasks"><button class="filter active" type="button" aria-pressed="true">All <span>5</span></button><button class="filter" type="button" aria-pressed="false">Active <span>3</span></button><button class="filter" type="button" aria-pressed="false">Completed <span>2</span></button></nav></div>
+      <ul class="task-list">
+        <li class="task-row"><label class="task-check"><input type="checkbox" checked><span class="custom-check" aria-hidden="true">✓</span><span class="task-name completed">Review project proposal</span></label><span class="priority high">High</span><time datetime="2026-12-24" class="due-date">Today</time><div class="task-actions"><button type="button" aria-label="Edit Review project proposal">Edit</button><button type="button" class="delete" aria-label="Delete Review project proposal">Delete</button></div></li>
+        <li class="task-row"><label class="task-check"><input type="checkbox"><span class="custom-check" aria-hidden="true"></span><span class="task-name">Prepare weekly presentation</span></label><span class="priority medium">Medium</span><time datetime="2026-12-25" class="due-date">Tomorrow</time><div class="task-actions"><button type="button" aria-label="Edit Prepare weekly presentation">Edit</button><button type="button" class="delete" aria-label="Delete Prepare weekly presentation">Delete</button></div></li>
+        <li class="task-row"><label class="task-check"><input type="checkbox"><span class="custom-check" aria-hidden="true"></span><span class="task-name">Pick up groceries</span></label><span class="priority low">Low</span><time datetime="2026-12-26" class="due-date">Dec 26</time><div class="task-actions"><button type="button" aria-label="Edit Pick up groceries">Edit</button><button type="button" class="delete" aria-label="Delete Pick up groceries">Delete</button></div></li>
+        <li class="task-row"><label class="task-check"><input type="checkbox" checked><span class="custom-check" aria-hidden="true">✓</span><span class="task-name completed">Reply to client emails</span></label><span class="priority medium">Medium</span><time datetime="2026-12-24" class="due-date">Today</time><div class="task-actions"><button type="button" aria-label="Edit Reply to client emails">Edit</button><button type="button" class="delete" aria-label="Delete Reply to client emails">Delete</button></div></li>
+        <li class="task-row"><label class="task-check"><input type="checkbox"><span class="custom-check" aria-hidden="true"></span><span class="task-name">Read for 20 minutes</span></label><span class="priority low">Low</span><time datetime="2026-12-27" class="due-date">Dec 27</time><div class="task-actions"><button type="button" aria-label="Edit Read for 20 minutes">Edit</button><button type="button" class="delete" aria-label="Delete Read for 20 minutes">Delete</button></div></li>
+      </ul>
+      <footer class="list-footer"><span><strong>2</strong> completed</span><span>Keep going, you're doing great <span aria-hidden="true">✦</span></span></footer>
+    </section>
+    <footer class="page-footer">Made for a more mindful day <span aria-hidden="true">·</span> My Daily Tasks</footer>
+  </main>
+</body>
+</html>
